@@ -2,7 +2,7 @@
 title: Engagemii Index (AI visibility of companies)
 homepage: https://engagemii.com/sample
 category: Economics
-description: How visible companies are to AI assistants (ChatGPT, Claude, Perplexity, Gemini and others). Free sample of 500 US companies with an AI visibility score, which AI engines read about each company and how often, industry, location, tech stack and business relationships on record (113 columns, CSV). A second free list covers 1 million companies with website, AI visibility level (High/Medium/Low), whether AI engines read about the company in the last 30 days and whether it has business relationships on record. Both are samples of the Engagemii Index, which covers 82 million+ companies.
+description: How visible companies are to AI assistants (ChatGPT, Claude, Perplexity, Gemini and others). Free sample of 500 US companies with an AI visibility score, which AI engines read about each company and how often, industry, location, tech stack and business relationships on record (116 columns, CSV). A second free list covers 1 million companies with website, AI visibility level (High/Medium/Low), whether AI engines read about the company in the last 30 days and whether it has business relationships on record. Both are samples of the Engagemii Index, which covers 82 million+ companies.
 version: 2026.11
 keywords: companies, business, artificial intelligence, AI search, AI visibility, marketing, sales, firmographics, web crawlers
 image:
